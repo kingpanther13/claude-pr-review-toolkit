@@ -1,0 +1,7 @@
+{
+  "name": "pr-review-toolkit-a",
+  "description": "Unsteered multi-agent PR review: six specialized pra-* agents plus an orchestrating skill",
+  "version": "1.0.0",
+  "author": { "name": "kingpanther13" },
+  "license": "Apache-2.0"
+}

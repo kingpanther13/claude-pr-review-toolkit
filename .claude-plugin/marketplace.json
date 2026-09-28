@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "kingpanther13-tools",
+  "description": "Claude Code plugins by kingpanther13",
+  "owner": { "name": "kingpanther13" },
+  "plugins": [
+    {
+      "name": "pr-review-toolkit-a",
+      "description": "Unsteered multi-agent PR review: six specialized pra-* agents plus an orchestrating skill",
+      "source": "./plugins/pr-review-toolkit-a",
+      "category": "development"
+    }
+  ]
+}
