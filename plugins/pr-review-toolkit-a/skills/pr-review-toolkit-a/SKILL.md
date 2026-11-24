@@ -81,6 +81,9 @@ it names, in the test harness, to show the gap or the wrong result.
    - Identify the changed files (`git diff --name-only`, or the PR's file list)
    - Check whether a PR already exists: `gh pr view`
    - Parse arguments for specific review aspects; default is all applicable
+   - The user may narrow the scope to the diff between two commits
+     (`git diff <base>..<head>`) instead of the whole PR. Then that diff is the
+     scope for every agent and every later step.
 
 2. **Pick the applicable agents**
    - Always: `pra-code-reviewer`
@@ -142,6 +145,9 @@ it names, in the test harness, to show the gap or the wrong result.
    Writing a verdict from the finding's text or from the source, or
    telling a fixer to "confirm it first", is not verification. An agent's
    own recommendation to skip something is input, not a verdict.
+
+   A finding that cannot be reproduced live may not be a real defect. Treat
+   it with suspicion, and dismiss it when the attempts below fail.
 
    A finding is invalid, and is dismissed with what was tried, when:
    - it cannot be reproduced in normal use, even if the code suggests a
