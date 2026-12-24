@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "pr-review-toolkit-a",
-      "description": "Unsteered multi-agent PR review: six specialized pra-* agents plus an orchestrating skill",
+      "description": "Unsteered multi-agent PR review: seven specialized pra-* agents plus an orchestrating skill",
       "source": "./plugins/pr-review-toolkit-a",
       "category": "development"
     }

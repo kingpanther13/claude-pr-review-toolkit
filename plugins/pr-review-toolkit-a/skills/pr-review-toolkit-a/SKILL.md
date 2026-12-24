@@ -131,8 +131,13 @@ it names, in the test harness, to show the gap or the wrong result.
    with the PR's code installed (the dev environment, a test hub), by
    doing what a user or agent would do through the product:
    - A behaviour claim: make the call and read what comes back.
-   - A comment, docstring or tool-text claim: run the behaviour the text
-     describes and compare.
+   - A comment, docstring, doc or tool-text claim: run the behaviour the
+     text describes and compare. These can ALWAYS be live-verified and MUST
+     be: what a comment or doc says, or what it leaves out, is behaviour you
+     can run (the call, the import, the restart, the test with the stated
+     dependency removed). Never dismiss one as "hypothetical", "wording
+     only" or "verified by reading", and never count one among the findings
+     that cannot be run.
    - A test claim (a gap, a vacuous or wrong test): run the tests. Put the
      defect back in the production code and show the existing tests still
      pass, or show the wrong behaviour in a run.
@@ -140,8 +145,8 @@ it names, in the test harness, to show the gap or the wrong result.
    Reading the code is not verification. It tells you where to look and
    what call to make. It stands alone only for the few findings that
    cannot be run at all (a licence or repo-rule question about a file's
-   contents, for example), and the report names each of those and says
-   why it could not be run. Expect that to be about one finding in twenty.
+   contents, for example; never a comment, docstring or doc claim), and
+   the report names each of those and says why it could not be run. Expect that to be about one finding in twenty.
    Writing a verdict from the finding's text or from the source, or
    telling a fixer to "confirm it first", is not verification. An agent's
    own recommendation to skip something is input, not a verdict.

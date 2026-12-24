@@ -1,6 +1,6 @@
 # pr-review-toolkit-a
 
-A Claude Code plugin for multi-agent PR review. Six specialized review agents
+A Claude Code plugin for multi-agent PR review. Seven specialized review agents
 (`pra-*`) plus a `pr-review-toolkit-a` skill that orchestrates them.
 
 What differs from the official `pr-review-toolkit`:
@@ -11,8 +11,11 @@ What differs from the official `pr-review-toolkit`:
   running suites, builds or linters.
 - **Repo guidance first.** Every agent reads `AGENTS.md` / `CLAUDE.md` /
   `CONTRIBUTING.md` / style guides and reports explicit-rule violations.
-- **Verify before reporting.** The orchestrator confirms each finding against
-  source before surfacing it.
+- **Compliance pass.** `pra-guidelines-compliance` checks the PR and the draft
+  review against the repo's own rules and produces the final review.
+- **Live-verify before reporting.** The orchestrator reproduces each finding
+  against a live environment before surfacing it, comment and doc claims
+  included.
 
 ## Install
 

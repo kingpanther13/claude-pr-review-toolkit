@@ -18,6 +18,8 @@ The draft review holds every finding the review agents made, unverified and unfi
 
 The draft review is the artifact under audit, not a source of truth about the PR: verify any claim it makes against the source before relying on it.
 
+Comment, docstring, doc and tool-text findings are kept like any other finding. You do not verify them yourself: the main agent live-verifies every finding after you, and these can always be live-verified (the behaviour a text describes, or omits, can be run). So never remove or demote one as cosmetic, wording-only, hypothetical or settled by reading, and never mark one as not runnable.
+
 ## Do NOT re-run CI-validated checks
 
 Do not run tests, builds, linters or formatters locally. Read CI status with `gh pr checks <number> --repo <owner>/<repo>` when a rule depends on it.
